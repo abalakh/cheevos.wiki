@@ -15,8 +15,16 @@
 | **Clear image cache** | Deletes downloaded badges and icons (shows how much space they use). They download again when needed. |
 | **About** | Version, license and credits. |
 
+Both **On-device and recent games** and **All games** also download the badges shown in
+Recent unlocks, even for games whose full achievement lists aren't downloaded.
+
 **A note on "Story only":** RetroAchievements has no spoiler flag. "Story only" relies on the type
 tags set developers add (Progression, Win condition, Missable). Tagging started in 2023, so many
 older sets have no tags, and "Story only" hides nothing there. Use **All** for those games.
 
-Settings are saved in `Saves/cheevos/settings.json`.
+Settings take effect immediately and are saved in `Saves/cheevos/settings.json` when you exit
+Cheevos, only if they changed. The file also remembers the Games progress/details view, the
+achievement list/grid view and sort (shared by all games), and the Awards view (carousel, grid
+or list). A power cut or forced kill before exit
+loses changes from that session. Older settings files work as usual: missing settings use their
+defaults, and unknown fields are ignored.
